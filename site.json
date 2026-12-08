@@ -13,5 +13,7 @@
     "triggerUuid": "701b58a4-ce1e-4c31-860e-5497d4d64ef2",
     "workersDev": "daisyparkerbooks-com.avoajacharles.workers.dev",
     "releaseHook": true
-  }
+  },
+  "cadence": "off",
+  "cadenceNote": "one-page author brand site (Daisy Parker, Novelist), no content to grow"
 }
