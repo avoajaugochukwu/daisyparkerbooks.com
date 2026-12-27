@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import BookCover from "./components/BookCover";
 import MailLink from "./components/MailLink";
 import Newsletter from "./components/Newsletter";
@@ -58,6 +59,10 @@ const nav = [
   { href: "#praise", label: "Praise" },
   { href: "#desk", label: "The Desk" },
 ];
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
@@ -239,14 +244,14 @@ export default function Home() {
       {/* ---- Praise -------------------------------------------------- */}
       <section id="praise" className="border-b border-line bg-bottle text-paper">
         <div className="mx-auto max-w-5xl px-6 py-20 sm:py-24">
-          <p className="label mb-12 !text-foil/80">Praise</p>
+          <p className="label mb-12 !text-foil-light">Praise</p>
           <ul className="grid gap-12 md:grid-cols-3">
             {praise.map((p) => (
               <li key={p.source}>
                 <blockquote className="font-display text-xl leading-snug text-paper sm:text-2xl">
                   “{p.quote}”
                 </blockquote>
-                <cite className="mt-5 block font-mono text-[0.72rem] uppercase not-italic tracking-[0.16em] text-foil/80">
+                <cite className="mt-5 block font-mono text-[0.72rem] uppercase not-italic tracking-[0.16em] text-foil-light">
                   {p.source}
                 </cite>
               </li>
