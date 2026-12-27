@@ -83,7 +83,9 @@ export default function Newsletter() {
         )}
         {status === "unchecked" && (
           <p className="mb-3 text-ink">
-            Please complete the verification check, then try again.
+            Please complete the verification check, then try again. No check
+            showing? Write to{" "}
+            <MailLink subject="Letters from the desk" className={linkClass} />.
           </p>
         )}
         {status === "error" && (
@@ -139,8 +141,8 @@ export default function Newsletter() {
           </div>
           <div ref={widgetRef} className="mt-3 min-h-[65px]" />
           <p id="newsletter-privacy" className="mt-3 text-sm text-ink-soft">
-            Your email is used only to send you these letters. To come off the
-            list, write to <MailLink subject="Take me off the list" className={linkClass} />.
+            Your email is used only to send you these letters, and kept until you
+            come off the list. To come off, write to <MailLink subject="Take me off the list" className={linkClass} />.
           </p>
         </form>
       )}
